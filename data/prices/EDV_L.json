@@ -6598,7 +6598,7 @@
       "high": 3484.5791015625,
       "low": 3389.0,
       "open": 3450.0,
-      "volume": 385199
+      "volume": 385233
     }
   ],
   "intraday": [
@@ -13017,5 +13017,5 @@
     "previous_close_date": "2026-11-26"
   },
   "ticker": "EDV.L",
-  "updated_at": "2026-11-28T03:58:09Z"
+  "updated_at": "2026-11-28T13:10:56Z"
 }
