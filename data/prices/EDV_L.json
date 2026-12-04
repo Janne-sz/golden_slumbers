@@ -6627,10 +6627,18 @@
     {
       "close": 3588.0,
       "date": "2026-12-03",
-      "high": 3633.0,
+      "high": 3634.0,
       "low": 3480.0,
       "open": 3528.0,
-      "volume": 624768
+      "volume": 624776
+    },
+    {
+      "close": 3491.0,
+      "date": "2026-12-04",
+      "high": 3495.0,
+      "low": 3439.0,
+      "open": 3451.0,
+      "volume": 36559
     }
   ],
   "intraday": [
@@ -13329,13 +13337,37 @@
       "open": 3586.0,
       "timestamp": "2026-12-03T16:00:00Z",
       "volume": 55522
+    },
+    {
+      "close": 3475.0,
+      "high": 3489.0,
+      "low": 3439.0,
+      "open": 3451.0,
+      "timestamp": "2026-12-04T08:00:00Z",
+      "volume": 35329
+    },
+    {
+      "close": 3490.0,
+      "high": 3495.0,
+      "low": 3476.0,
+      "open": 3476.0,
+      "timestamp": "2026-12-04T09:00:00Z",
+      "volume": 37144
+    },
+    {
+      "close": 3491.0,
+      "high": 3493.0,
+      "low": 3488.97998046875,
+      "open": 3493.0,
+      "timestamp": "2026-12-04T10:00:00Z",
+      "volume": 268
     }
   ],
   "quote": {
-    "as_of_date": "2026-12-03",
-    "previous_close": 3512.0,
-    "previous_close_date": "2026-12-02"
+    "as_of_date": "2026-12-04",
+    "previous_close": 3588.0,
+    "previous_close_date": "2026-12-03"
   },
   "ticker": "EDV.L",
-  "updated_at": "2026-12-03T19:36:23Z"
+  "updated_at": "2026-12-04T10:18:44Z"
 }
