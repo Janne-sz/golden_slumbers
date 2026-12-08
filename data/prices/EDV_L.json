@@ -6641,12 +6641,20 @@
       "volume": 441079
     },
     {
-      "close": 3662.0,
+      "close": 3686.0,
       "date": "2026-12-07",
       "high": 3719.0,
       "low": 3639.0,
       "open": 3667.0,
-      "volume": 144871
+      "volume": 439198
+    },
+    {
+      "close": 3693.0,
+      "date": "2026-12-08",
+      "high": 3736.0,
+      "low": 3668.0,
+      "open": 3728.0,
+      "volume": 130632
     }
   ],
   "intraday": [
@@ -13489,13 +13497,77 @@
       "open": 3663.0,
       "timestamp": "2026-12-07T16:00:00Z",
       "volume": 19306
+    },
+    {
+      "close": 3719.0,
+      "high": 3736.0,
+      "low": 3696.0,
+      "open": 3728.0,
+      "timestamp": "2026-12-08T08:00:00Z",
+      "volume": 19446
+    },
+    {
+      "close": 3713.0,
+      "high": 3723.194091796875,
+      "low": 3710.0,
+      "open": 3719.0,
+      "timestamp": "2026-12-08T09:00:00Z",
+      "volume": 5703
+    },
+    {
+      "close": 3699.0,
+      "high": 3718.0,
+      "low": 3699.0,
+      "open": 3714.0,
+      "timestamp": "2026-12-08T10:00:00Z",
+      "volume": 4960
+    },
+    {
+      "close": 3712.0,
+      "high": 3716.0,
+      "low": 3700.0,
+      "open": 3701.0,
+      "timestamp": "2026-12-08T11:00:00Z",
+      "volume": 61937
+    },
+    {
+      "close": 3708.0,
+      "high": 3716.0,
+      "low": 3702.0,
+      "open": 3712.0,
+      "timestamp": "2026-12-08T12:00:00Z",
+      "volume": 9554
+    },
+    {
+      "close": 3691.0,
+      "high": 3717.0,
+      "low": 3688.0,
+      "open": 3711.0,
+      "timestamp": "2026-12-08T13:00:00Z",
+      "volume": 162717
+    },
+    {
+      "close": 3690.0,
+      "high": 3732.0,
+      "low": 3668.0,
+      "open": 3688.0,
+      "timestamp": "2026-12-08T14:00:00Z",
+      "volume": 32123
+    },
+    {
+      "close": 3693.0,
+      "high": 3711.0,
+      "low": 3687.0,
+      "open": 3688.0,
+      "timestamp": "2026-12-08T15:00:00Z",
+      "volume": 17413
     }
   ],
   "quote": {
-    "as_of_date": "2026-12-07",
-    "previous_close": 3679.0,
-    "previous_close_date": "2026-12-04"
+    "as_of_date": "2026-12-08",
+    "previous_close": 3686.0,
+    "previous_close_date": "2026-12-07"
   },
   "ticker": "EDV.L",
-  "updated_at": "2026-12-08T03:36:34Z"
+  "updated_at": "2026-12-08T15:37:39Z"
 }
