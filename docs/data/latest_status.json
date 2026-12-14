@@ -64,8 +64,8 @@
         "ticker": "EDV.L"
       },
       {
-        "daily_rows": 837,
-        "intraday_rows": 700,
+        "daily_rows": 838,
+        "intraday_rows": 703,
         "ticker": "NST.AX"
       },
       {
@@ -89,7 +89,7 @@
         "ticker": "IS0E.DE"
       },
       {
-        "daily_rows": 846,
+        "daily_rows": 847,
         "intraday_rows": 1080,
         "ticker": "GC=F"
       },
@@ -100,7 +100,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-13T10:01:43Z",
+  "generated_at": "2026-12-14T01:59:05Z",
   "instruments": [
     {
       "base_severity": 4,
@@ -482,27 +482,27 @@
         "below_ma100": true,
         "below_ma200": true,
         "below_ma50": true,
-        "daily_change_pct": 0.319,
+        "daily_change_pct": 0.337,
         "data_is_stale": true,
         "down_streak_days": 1,
         "history_days": 827,
-        "hourly_change_pct": -0.212,
+        "hourly_change_pct": -0.194,
         "hourly_move_highlight": false,
         "intraday_changes": {
           "1h": {
-            "change_pct": -0.212,
+            "change_pct": -0.194,
             "reference_timestamp": "2026-12-11T19:30:00Z"
           },
           "2h": {
-            "change_pct": -0.335,
+            "change_pct": -0.317,
             "reference_timestamp": "2026-12-11T18:30:00Z"
           },
           "4h": {
-            "change_pct": -0.738,
+            "change_pct": -0.72,
             "reference_timestamp": "2026-12-11T16:30:00Z"
           }
         },
-        "last_price": 28.26,
+        "last_price": 28.265,
         "moving_averages": {
           "100": 31.8145,
           "200": 35.9739,
@@ -511,7 +511,7 @@
         "new_swing_low": false,
         "previous_close": 28.17,
         "previous_close_date": "2026-12-10",
-        "trailing_drawdown_pct": 27.594,
+        "trailing_drawdown_pct": 27.581,
         "trailing_peak_date": "2026-03-02",
         "trailing_peak_price": 39.03
       },
@@ -579,45 +579,45 @@
       "ticker": "EDV.L"
     },
     {
-      "base_severity": 3,
+      "base_severity": 4,
       "breadth_floor_applied": false,
       "include_in_breadth": true,
       "indicators": {
-        "as_of": "2026-12-11T05:00:00Z",
+        "as_of": "2026-12-14T01:00:00Z",
         "available": true,
-        "below_ma100": false,
+        "below_ma100": true,
         "below_ma200": false,
         "below_ma50": true,
-        "daily_change_pct": -3.429,
-        "data_is_stale": true,
-        "down_streak_days": 0,
-        "history_days": 837,
-        "hourly_change_pct": 0.085,
+        "daily_change_pct": -0.338,
+        "data_is_stale": false,
+        "down_streak_days": 1,
+        "history_days": 838,
+        "hourly_change_pct": -0.422,
         "hourly_move_highlight": false,
         "intraday_changes": {
           "1h": {
-            "change_pct": 0.085,
-            "reference_timestamp": "2026-12-11T04:00:00Z"
+            "change_pct": -0.422,
+            "reference_timestamp": "2026-12-14T00:00:00Z"
           },
           "2h": {
-            "change_pct": 0.297,
-            "reference_timestamp": "2026-12-11T03:00:00Z"
+            "change_pct": -0.569,
+            "reference_timestamp": "2026-12-13T23:00:00Z"
           },
           "4h": {
-            "change_pct": 0.51,
-            "reference_timestamp": "2026-12-11T01:00:00Z"
+            "change_pct": -0.254,
+            "reference_timestamp": "2026-12-11T04:00:00Z"
           }
         },
-        "last_price": 23.66,
+        "last_price": 23.58,
         "moving_averages": {
-          "100": 23.5904,
-          "200": 22.3844,
-          "50": 24.5842
+          "100": 23.6226,
+          "200": 22.3527,
+          "50": 24.5776
         },
         "new_swing_low": false,
-        "previous_close": 24.5,
-        "previous_close_date": "2026-12-10",
-        "trailing_drawdown_pct": 11.485,
+        "previous_close": 23.66,
+        "previous_close_date": "2026-12-13",
+        "trailing_drawdown_pct": 11.785,
         "trailing_peak_date": "2026-11-11",
         "trailing_peak_price": 26.73
       },
@@ -625,9 +625,10 @@
       "name": "Northern Star Resources Ltd",
       "price_unit": "AUD",
       "reasons": [
-        "drawdown_or_confluence_level_3"
+        "drawdown_or_confluence_level_3",
+        "ma100_escalator"
       ],
-      "severity": 3,
+      "severity": 4,
       "ticker": "NST.AX"
     },
     {
@@ -640,27 +641,27 @@
         "below_ma100": true,
         "below_ma200": true,
         "below_ma50": false,
-        "daily_change_pct": 2.198,
+        "daily_change_pct": 2.225,
         "data_is_stale": true,
         "down_streak_days": 1,
         "history_days": 827,
-        "hourly_change_pct": -0.301,
+        "hourly_change_pct": -0.275,
         "hourly_move_highlight": false,
         "intraday_changes": {
           "1h": {
-            "change_pct": -0.301,
+            "change_pct": -0.275,
             "reference_timestamp": "2026-12-11T19:30:00Z"
           },
           "2h": {
-            "change_pct": -0.651,
+            "change_pct": -0.625,
             "reference_timestamp": "2026-12-11T18:30:00Z"
           },
           "4h": {
-            "change_pct": -0.987,
+            "change_pct": -0.961,
             "reference_timestamp": "2026-12-11T16:30:00Z"
           }
         },
-        "last_price": 38.13,
+        "last_price": 38.14,
         "moving_averages": {
           "100": 38.5054,
           "200": 39.9911,
@@ -669,7 +670,7 @@
         "new_swing_low": false,
         "previous_close": 37.31,
         "previous_close_date": "2026-12-10",
-        "trailing_drawdown_pct": 21.961,
+        "trailing_drawdown_pct": 21.94,
         "trailing_peak_date": "2026-01-28",
         "trailing_peak_price": 48.86
       },
@@ -843,48 +844,48 @@
       "ticker": "IS0E.DE"
     },
     {
-      "base_severity": 4,
+      "base_severity": 5,
       "breadth_floor_applied": false,
       "include_in_breadth": false,
       "indicators": {
-        "as_of": "2026-12-11T21:00:00Z",
+        "as_of": "2026-12-14T01:00:00Z",
         "ath_date": "2026-01-28",
-        "ath_drawdown_pct": 33.017,
+        "ath_drawdown_pct": 33.158,
         "ath_price": 5589,
         "available": true,
         "below_ma100": true,
         "below_ma200": true,
         "below_ma50": true,
-        "daily_change_pct": -0.056,
-        "data_is_stale": true,
-        "down_streak_days": 1,
-        "history_days": 846,
-        "hourly_change_pct": 0.021,
+        "daily_change_pct": -0.211,
+        "data_is_stale": false,
+        "down_streak_days": 3,
+        "history_days": 847,
+        "hourly_change_pct": -0.535,
         "hourly_move_highlight": false,
         "intraday_changes": {
           "1h": {
-            "change_pct": 0.021,
-            "reference_timestamp": "2026-12-11T20:00:00Z"
+            "change_pct": -0.535,
+            "reference_timestamp": "2026-12-14T00:00:00Z"
           },
           "2h": {
-            "change_pct": 0.0,
-            "reference_timestamp": "2026-12-11T19:00:00Z"
+            "change_pct": -0.644,
+            "reference_timestamp": "2026-12-13T23:00:00Z"
           },
           "4h": {
-            "change_pct": 0.04,
-            "reference_timestamp": "2026-12-11T17:00:00Z"
+            "change_pct": -0.19,
+            "reference_timestamp": "2026-12-11T20:00:00Z"
           }
         },
-        "last_price": 3743.7,
+        "last_price": 3735.8,
         "moving_averages": {
-          "100": 4123.103,
-          "200": 4257.751,
-          "50": 3887.834
+          "100": 4116.278,
+          "200": 4254.431,
+          "50": 3879.138
         },
         "new_swing_low": false,
-        "previous_close": 3745.8,
-        "previous_close_date": "2026-12-10",
-        "trailing_drawdown_pct": 20.798,
+        "previous_close": 3743.7,
+        "previous_close_date": "2026-12-13",
+        "trailing_drawdown_pct": 20.966,
         "trailing_peak_date": "2026-01-29",
         "trailing_peak_price": 4726.7998
       },
@@ -892,11 +893,11 @@
       "name": "Gold spot (COMEX futures)",
       "price_unit": "USD/oz",
       "reasons": [
-        "drawdown_or_confluence_level_3",
+        "drawdown_and_confluence_level_4",
         "ma100_escalator"
       ],
       "role": "gold_confirmation",
-      "severity": 4,
+      "severity": 5,
       "ticker": "GC=F"
     },
     {
@@ -1060,7 +1061,9 @@
       "ticker": "0P0001KRE8"
     }
   ],
-  "notifications_sent": [],
+  "notifications_sent": [
+    "NST.AX"
+  ],
   "schema_version": 1,
   "status": "degraded"
 }
