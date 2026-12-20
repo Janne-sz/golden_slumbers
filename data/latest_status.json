@@ -103,7 +103,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-19T22:15:36Z",
+  "generated_at": "2026-12-20T01:08:48Z",
   "instruments": [
     {
       "base_severity": 4,
@@ -863,11 +863,11 @@
         "data_is_stale": true,
         "down_streak_days": 0,
         "history_days": 852,
-        "hourly_change_pct": 0.352,
+        "hourly_change_pct": 0.355,
         "hourly_move_highlight": false,
         "intraday_changes": {
           "1h": {
-            "change_pct": 0.352,
+            "change_pct": 0.355,
             "reference_timestamp": "2026-12-18T20:00:00Z"
           },
           "2h": {
