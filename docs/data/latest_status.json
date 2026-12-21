@@ -50,13 +50,13 @@
         "ticker": "AGI"
       },
       {
-        "daily_rows": 840,
-        "intraday_rows": 936,
+        "daily_rows": 841,
+        "intraday_rows": 937,
         "ticker": "EDV.L"
       },
       {
         "daily_rows": 843,
-        "intraday_rows": 738,
+        "intraday_rows": 742,
         "ticker": "NST.AX"
       },
       {
@@ -75,18 +75,18 @@
         "ticker": "GDX"
       },
       {
-        "daily_rows": 842,
-        "intraday_rows": 945,
+        "daily_rows": 843,
+        "intraday_rows": 946,
         "ticker": "IS0E.DE"
       },
       {
-        "daily_rows": 853,
+        "daily_rows": 854,
         "intraday_rows": 1080,
         "ticker": "GC=F"
       },
       {
-        "daily_rows": 841,
-        "intraday_rows": 945,
+        "daily_rows": 842,
+        "intraday_rows": 946,
         "ticker": "PPFB.DE"
       },
       {
@@ -101,7 +101,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-21T02:16:52Z",
+  "generated_at": "2026-12-21T09:13:05Z",
   "instruments": [
     {
       "base_severity": 4,
@@ -531,41 +531,41 @@
       "breadth_floor_applied": false,
       "include_in_breadth": true,
       "indicators": {
-        "as_of": "2026-12-18T16:00:00Z",
+        "as_of": "2026-12-21T08:00:00Z",
         "available": true,
         "below_ma100": true,
         "below_ma200": true,
         "below_ma50": true,
-        "daily_change_pct": 0.253,
-        "data_is_stale": true,
+        "daily_change_pct": -0.224,
+        "data_is_stale": false,
         "down_streak_days": 0,
-        "history_days": 840,
-        "hourly_change_pct": 0.593,
+        "history_days": 841,
+        "hourly_change_pct": 0.028,
         "hourly_move_highlight": false,
         "intraday_changes": {
           "1h": {
-            "change_pct": 0.593,
-            "reference_timestamp": "2026-12-18T15:00:00Z"
+            "change_pct": 0.028,
+            "reference_timestamp": "2026-12-18T16:00:00Z"
           },
           "2h": {
-            "change_pct": 1.83,
-            "reference_timestamp": "2026-12-18T14:00:00Z"
+            "change_pct": 0.621,
+            "reference_timestamp": "2026-12-18T15:00:00Z"
           },
           "4h": {
-            "change_pct": 1.193,
-            "reference_timestamp": "2026-12-18T12:00:00Z"
+            "change_pct": 1.858,
+            "reference_timestamp": "2026-12-18T13:00:00Z"
           }
         },
-        "last_price": 3562.0,
+        "last_price": 3563.0,
         "moving_averages": {
-          "100": 4054.9622,
-          "200": 4139.8385,
-          "50": 3742.96
+          "100": 4055.3722,
+          "200": 4134.4877,
+          "50": 3730.84
         },
         "new_swing_low": false,
-        "previous_close": 3553.0,
-        "previous_close_date": "2026-12-17",
-        "trailing_drawdown_pct": 26.738,
+        "previous_close": 3571.0,
+        "previous_close_date": "2026-12-18",
+        "trailing_drawdown_pct": 26.717,
         "trailing_peak_date": "2026-02-27",
         "trailing_peak_price": 4862.0
       },
@@ -584,41 +584,41 @@
       "breadth_floor_applied": false,
       "include_in_breadth": true,
       "indicators": {
-        "as_of": "2026-12-21T01:00:00Z",
+        "as_of": "2026-12-21T05:00:00Z",
         "available": true,
         "below_ma100": true,
         "below_ma200": false,
         "below_ma50": true,
-        "daily_change_pct": -2.508,
-        "data_is_stale": false,
+        "daily_change_pct": -3.329,
+        "data_is_stale": true,
         "down_streak_days": 2,
         "history_days": 843,
-        "hourly_change_pct": -0.573,
+        "hourly_change_pct": 0.045,
         "hourly_move_highlight": false,
         "intraday_changes": {
           "1h": {
-            "change_pct": -0.573,
-            "reference_timestamp": "2026-12-21T00:00:00Z"
+            "change_pct": 0.045,
+            "reference_timestamp": "2026-12-21T04:00:00Z"
           },
           "2h": {
-            "change_pct": -0.529,
-            "reference_timestamp": "2026-12-20T23:00:00Z"
+            "change_pct": 0.224,
+            "reference_timestamp": "2026-12-21T03:00:00Z"
           },
           "4h": {
-            "change_pct": -2.676,
-            "reference_timestamp": "2026-12-18T04:00:00Z"
+            "change_pct": -0.843,
+            "reference_timestamp": "2026-12-21T01:00:00Z"
           }
         },
-        "last_price": 22.55,
+        "last_price": 22.36,
         "moving_averages": {
-          "100": 23.8009,
-          "200": 22.2739,
-          "50": 24.5158
+          "100": 23.799,
+          "200": 22.273,
+          "50": 24.512
         },
         "new_swing_low": false,
         "previous_close": 23.13,
         "previous_close_date": "2026-12-20",
-        "trailing_drawdown_pct": 15.638,
+        "trailing_drawdown_pct": 16.349,
         "trailing_peak_date": "2026-11-11",
         "trailing_peak_price": 26.73
       },
@@ -796,41 +796,41 @@
       "breadth_floor_applied": false,
       "include_in_breadth": false,
       "indicators": {
-        "as_of": "2026-12-18T16:00:00Z",
+        "as_of": "2026-12-21T08:00:00Z",
         "available": true,
         "below_ma100": true,
         "below_ma200": true,
         "below_ma50": true,
-        "daily_change_pct": 0.429,
-        "data_is_stale": true,
+        "daily_change_pct": -0.191,
+        "data_is_stale": false,
         "down_streak_days": 0,
-        "history_days": 842,
-        "hourly_change_pct": 0.982,
+        "history_days": 843,
+        "hourly_change_pct": -0.133,
         "hourly_move_highlight": false,
         "intraday_changes": {
           "1h": {
-            "change_pct": 0.982,
-            "reference_timestamp": "2026-12-18T15:00:00Z"
+            "change_pct": -0.133,
+            "reference_timestamp": "2026-12-18T16:00:00Z"
           },
           "2h": {
-            "change_pct": 1.967,
-            "reference_timestamp": "2026-12-18T14:00:00Z"
+            "change_pct": 0.848,
+            "reference_timestamp": "2026-12-18T15:00:00Z"
           },
           "4h": {
-            "change_pct": 1.708,
-            "reference_timestamp": "2026-12-18T12:00:00Z"
+            "change_pct": 2.432,
+            "reference_timestamp": "2026-12-18T13:00:00Z"
           }
         },
-        "last_price": 33.95,
+        "last_price": 33.905,
         "moving_averages": {
-          "100": 35.8249,
-          "200": 34.9184,
-          "50": 34.1474
+          "100": 35.8633,
+          "200": 34.8882,
+          "50": 34.091
         },
         "new_swing_low": false,
-        "previous_close": 33.805,
-        "previous_close_date": "2026-12-17",
-        "trailing_drawdown_pct": 17.995,
+        "previous_close": 33.97,
+        "previous_close_date": "2026-12-18",
+        "trailing_drawdown_pct": 18.104,
         "trailing_peak_date": "2026-02-27",
         "trailing_peak_price": 41.4
       },
@@ -849,44 +849,44 @@
       "breadth_floor_applied": false,
       "include_in_breadth": false,
       "indicators": {
-        "as_of": "2026-12-21T02:00:00Z",
+        "as_of": "2026-12-21T09:00:00Z",
         "ath_date": "2026-01-28",
-        "ath_drawdown_pct": 34.147,
+        "ath_drawdown_pct": 34.427,
         "ath_price": 5589,
         "available": true,
         "below_ma100": true,
         "below_ma200": true,
         "below_ma50": true,
-        "daily_change_pct": 0.071,
+        "daily_change_pct": -0.353,
         "data_is_stale": false,
         "down_streak_days": 0,
-        "history_days": 853,
-        "hourly_change_pct": -0.217,
+        "history_days": 854,
+        "hourly_change_pct": 0.049,
         "hourly_move_highlight": false,
         "intraday_changes": {
           "1h": {
-            "change_pct": -0.217,
-            "reference_timestamp": "2026-12-21T01:00:00Z"
+            "change_pct": 0.049,
+            "reference_timestamp": "2026-12-21T08:00:00Z"
           },
           "2h": {
-            "change_pct": -0.61,
-            "reference_timestamp": "2026-12-21T00:00:00Z"
+            "change_pct": -0.095,
+            "reference_timestamp": "2026-12-21T07:00:00Z"
           },
           "4h": {
-            "change_pct": 0.071,
-            "reference_timestamp": "2026-12-18T21:00:00Z"
+            "change_pct": -0.305,
+            "reference_timestamp": "2026-12-21T05:00:00Z"
           }
         },
-        "last_price": 3680.5,
+        "last_price": 3664.8999,
         "moving_averages": {
-          "100": 4065.126,
-          "200": 4228.358,
-          "50": 3824.46
+          "100": 4055.793,
+          "200": 4223.425,
+          "50": 3817.6
         },
         "new_swing_low": false,
         "previous_close": 3677.9,
         "previous_close_date": "2026-12-20",
-        "trailing_drawdown_pct": 22.135,
+        "trailing_drawdown_pct": 22.466,
         "trailing_peak_date": "2026-01-29",
         "trailing_peak_price": 4726.7998
       },
@@ -906,41 +906,41 @@
       "breadth_floor_applied": false,
       "include_in_breadth": false,
       "indicators": {
-        "as_of": "2026-12-18T16:00:00Z",
+        "as_of": "2026-12-21T08:00:00Z",
         "available": true,
         "below_ma100": true,
         "below_ma200": true,
         "below_ma50": true,
-        "daily_change_pct": -0.578,
-        "data_is_stale": true,
-        "down_streak_days": 0,
-        "history_days": 841,
-        "hourly_change_pct": 0.204,
+        "daily_change_pct": -0.121,
+        "data_is_stale": false,
+        "down_streak_days": 1,
+        "history_days": 842,
+        "hourly_change_pct": -0.106,
         "hourly_move_highlight": false,
         "intraday_changes": {
           "1h": {
-            "change_pct": 0.204,
-            "reference_timestamp": "2026-12-18T15:00:00Z"
+            "change_pct": -0.106,
+            "reference_timestamp": "2026-12-18T16:00:00Z"
           },
           "2h": {
-            "change_pct": 0.349,
-            "reference_timestamp": "2026-12-18T14:00:00Z"
+            "change_pct": 0.098,
+            "reference_timestamp": "2026-12-18T15:00:00Z"
           },
           "4h": {
-            "change_pct": -0.06,
-            "reference_timestamp": "2026-12-18T12:00:00Z"
+            "change_pct": 0.189,
+            "reference_timestamp": "2026-12-18T13:00:00Z"
           }
         },
-        "last_price": 66.2,
+        "last_price": 66.13,
         "moving_averages": {
-          "100": 70.5824,
-          "200": 72.5164,
-          "50": 68.0024
+          "100": 70.5633,
+          "200": 72.4135,
+          "50": 67.8776
         },
         "new_swing_low": false,
-        "previous_close": 66.585,
-        "previous_close_date": "2026-12-17",
-        "trailing_drawdown_pct": 14.79,
+        "previous_close": 66.21,
+        "previous_close_date": "2026-12-18",
+        "trailing_drawdown_pct": 14.88,
         "trailing_peak_date": "2026-03-02",
         "trailing_peak_price": 77.69
       },
