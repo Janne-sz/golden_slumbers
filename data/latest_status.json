@@ -101,7 +101,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-24T23:33:09Z",
+  "generated_at": "2026-12-25T06:20:07Z",
   "instruments": [
     {
       "base_severity": 4,
@@ -856,19 +856,19 @@
         "below_ma100": true,
         "below_ma200": true,
         "below_ma50": true,
-        "daily_change_pct": 0.724,
+        "daily_change_pct": -0.052,
         "data_is_stale": true,
         "down_streak_days": 0,
         "history_days": 857,
-        "hourly_change_pct": -0.038,
+        "hourly_change_pct": -0.088,
         "hourly_move_highlight": false,
         "intraday_changes": {
           "1h": {
-            "change_pct": -0.038,
+            "change_pct": -0.088,
             "reference_timestamp": "2026-12-24T16:30:00Z"
           },
           "2h": {
-            "change_pct": -0.115,
+            "change_pct": -0.123,
             "reference_timestamp": "2026-12-24T15:30:00Z"
           },
           "4h": {
@@ -883,7 +883,7 @@
           "50": 3792.168
         },
         "new_swing_low": false,
-        "previous_close": 3618.6,
+        "previous_close": 3646.7,
         "previous_close_date": "2026-12-23",
         "trailing_drawdown_pct": 22.891,
         "trailing_peak_date": "2026-01-29",
