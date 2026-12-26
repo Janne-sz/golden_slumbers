@@ -101,7 +101,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-26T07:25:41Z",
+  "generated_at": "2026-12-26T14:57:13Z",
   "instruments": [
     {
       "base_severity": 4,
@@ -868,7 +868,7 @@
             "reference_timestamp": "2026-12-24T16:30:00Z"
           },
           "2h": {
-            "change_pct": -0.123,
+            "change_pct": -0.129,
             "reference_timestamp": "2026-12-24T15:30:00Z"
           },
           "4h": {
