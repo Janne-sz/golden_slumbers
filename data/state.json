@@ -2,7 +2,7 @@
   "breadth_active": false,
   "instruments": {
     "0P00000B0I": {
-      "last_checked_at": "2026-12-29T04:41:08Z",
+      "last_checked_at": "2026-12-29T13:39:14Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T14:30:00Z",
       "last_intraday_timestamp": "2026-12-28T14:30:00Z",
@@ -12,7 +12,7 @@
       "trailing_peak_price": 120.28
     },
     "0P0001KRE8": {
-      "last_checked_at": "2026-12-29T04:41:08Z",
+      "last_checked_at": "2026-12-29T13:39:14Z",
       "last_daily_timestamp": "2026-12-23",
       "last_data_timestamp": "2026-12-23T14:30:00Z",
       "last_intraday_timestamp": "2026-12-23T14:30:00Z",
@@ -22,7 +22,7 @@
       "trailing_peak_price": 271.49
     },
     "AEM": {
-      "last_checked_at": "2026-12-29T04:41:02Z",
+      "last_checked_at": "2026-12-29T13:39:10Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T20:30:00Z",
       "last_intraday_timestamp": "2026-12-28T20:30:00Z",
@@ -32,7 +32,7 @@
       "trailing_peak_price": 224.04
     },
     "AGI": {
-      "last_checked_at": "2026-12-29T04:41:03Z",
+      "last_checked_at": "2026-12-29T13:39:11Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T20:30:00Z",
       "last_intraday_timestamp": "2026-12-28T20:30:00Z",
@@ -42,7 +42,7 @@
       "trailing_peak_price": 39.03
     },
     "AU": {
-      "last_checked_at": "2026-12-29T04:41:00Z",
+      "last_checked_at": "2026-12-29T13:39:09Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T20:30:00Z",
       "last_intraday_timestamp": "2026-12-28T20:30:00Z",
@@ -52,7 +52,7 @@
       "trailing_peak_price": 123.31
     },
     "B": {
-      "last_checked_at": "2026-12-29T04:40:59Z",
+      "last_checked_at": "2026-12-29T13:39:08Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T20:30:00Z",
       "last_intraday_timestamp": "2026-12-28T20:30:00Z",
@@ -62,17 +62,17 @@
       "trailing_peak_price": 48.6827
     },
     "EDV.L": {
-      "last_checked_at": "2026-12-29T04:41:03Z",
-      "last_daily_timestamp": "2026-12-24",
-      "last_data_timestamp": "2026-12-24T11:00:00Z",
-      "last_intraday_timestamp": "2026-12-24T11:00:00Z",
+      "last_checked_at": "2026-12-29T13:39:11Z",
+      "last_daily_timestamp": "2026-12-29",
+      "last_data_timestamp": "2026-12-29T13:00:00Z",
+      "last_intraday_timestamp": "2026-12-29T13:00:00Z",
       "peak_initialized_at": "2026-08-25T19:48:42Z",
       "previous_base_severity": 4,
       "trailing_peak_date": "2026-02-27",
       "trailing_peak_price": 4862.0
     },
     "FNV": {
-      "last_checked_at": "2026-12-29T04:41:01Z",
+      "last_checked_at": "2026-12-29T13:39:10Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T20:30:00Z",
       "last_intraday_timestamp": "2026-12-28T20:30:00Z",
@@ -82,17 +82,17 @@
       "trailing_peak_price": 271.75
     },
     "GC=F": {
-      "last_checked_at": "2026-12-29T04:41:06Z",
-      "last_daily_timestamp": "2026-12-28",
-      "last_data_timestamp": "2026-12-29T04:00:00Z",
-      "last_intraday_timestamp": "2026-12-29T04:00:00Z",
+      "last_checked_at": "2026-12-29T13:39:13Z",
+      "last_daily_timestamp": "2026-12-29",
+      "last_data_timestamp": "2026-12-29T13:00:00Z",
+      "last_intraday_timestamp": "2026-12-29T13:00:00Z",
       "peak_initialized_at": "2026-08-25T19:48:42Z",
       "previous_base_severity": 4,
       "trailing_peak_date": "2026-01-29",
       "trailing_peak_price": 4726.7998
     },
     "GDX": {
-      "last_checked_at": "2026-12-29T04:41:05Z",
+      "last_checked_at": "2026-12-29T13:39:12Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T20:30:00Z",
       "last_intraday_timestamp": "2026-12-28T20:30:00Z",
@@ -102,7 +102,7 @@
       "trailing_peak_price": 105.54
     },
     "GFI": {
-      "last_checked_at": "2026-12-29T04:41:04Z",
+      "last_checked_at": "2026-12-29T13:39:12Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T20:30:00Z",
       "last_intraday_timestamp": "2026-12-28T20:30:00Z",
@@ -131,17 +131,17 @@
       "trailing_peak_price": 90.6475
     },
     "IS0E.DE": {
-      "last_checked_at": "2026-12-29T04:41:06Z",
-      "last_daily_timestamp": "2026-12-28",
-      "last_data_timestamp": "2026-12-28T16:00:00Z",
-      "last_intraday_timestamp": "2026-12-28T16:00:00Z",
+      "last_checked_at": "2026-12-29T13:39:13Z",
+      "last_daily_timestamp": "2026-12-29",
+      "last_data_timestamp": "2026-12-29T13:00:00Z",
+      "last_intraday_timestamp": "2026-12-29T13:00:00Z",
       "peak_initialized_at": "2026-08-26T11:46:21Z",
       "previous_base_severity": 4,
       "trailing_peak_date": "2026-02-27",
       "trailing_peak_price": 41.4
     },
     "KGC": {
-      "last_checked_at": "2026-12-29T04:41:02Z",
+      "last_checked_at": "2026-12-29T13:39:10Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T20:30:00Z",
       "last_intraday_timestamp": "2026-12-28T20:30:00Z",
@@ -151,7 +151,7 @@
       "trailing_peak_price": 33.46
     },
     "NEM": {
-      "last_checked_at": "2026-12-29T04:40:59Z",
+      "last_checked_at": "2026-12-29T13:39:09Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T20:30:00Z",
       "last_intraday_timestamp": "2026-12-28T20:30:00Z",
@@ -161,17 +161,17 @@
       "trailing_peak_price": 135.135
     },
     "NST.AX": {
-      "last_checked_at": "2026-12-29T04:41:04Z",
+      "last_checked_at": "2026-12-29T13:39:11Z",
       "last_daily_timestamp": "2026-12-29",
-      "last_data_timestamp": "2026-12-29T04:00:00Z",
-      "last_intraday_timestamp": "2026-12-29T04:00:00Z",
+      "last_data_timestamp": "2026-12-29T05:00:00Z",
+      "last_intraday_timestamp": "2026-12-29T05:00:00Z",
       "peak_initialized_at": "2026-08-25T19:48:42Z",
       "previous_base_severity": 4,
       "trailing_peak_date": "2026-11-11",
       "trailing_peak_price": 26.73
     },
     "PAAS": {
-      "last_checked_at": "2026-12-29T04:41:05Z",
+      "last_checked_at": "2026-12-29T13:39:12Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T20:30:00Z",
       "last_intraday_timestamp": "2026-12-28T20:30:00Z",
@@ -181,10 +181,10 @@
       "trailing_peak_price": 54.915
     },
     "PPFB.DE": {
-      "last_checked_at": "2026-12-29T04:41:07Z",
-      "last_daily_timestamp": "2026-12-28",
-      "last_data_timestamp": "2026-12-28T16:00:00Z",
-      "last_intraday_timestamp": "2026-12-28T16:00:00Z",
+      "last_checked_at": "2026-12-29T13:39:13Z",
+      "last_daily_timestamp": "2026-12-29",
+      "last_data_timestamp": "2026-12-29T13:00:00Z",
+      "last_intraday_timestamp": "2026-12-29T13:00:00Z",
       "peak_initialized_at": "2026-08-26T11:46:21Z",
       "previous_base_severity": 5,
       "trailing_peak_date": "2026-03-02",
@@ -200,7 +200,7 @@
       "trailing_peak_price": 3551.978
     },
     "WPM": {
-      "last_checked_at": "2026-12-29T04:41:00Z",
+      "last_checked_at": "2026-12-29T13:39:09Z",
       "last_daily_timestamp": "2026-12-28",
       "last_data_timestamp": "2026-12-28T20:30:00Z",
       "last_intraday_timestamp": "2026-12-28T20:30:00Z",
@@ -210,6 +210,6 @@
       "trailing_peak_price": 163.71
     }
   },
-  "last_run_at": "2026-12-29T04:41:08Z",
+  "last_run_at": "2026-12-29T13:39:14Z",
   "schema_version": 1
 }
