@@ -6758,7 +6758,15 @@
       "high": 3633.0,
       "low": 3531.0,
       "open": 3596.0,
-      "volume": 633055
+      "volume": 633069
+    },
+    {
+      "close": 3547.0,
+      "date": "2026-12-30",
+      "high": 3571.0,
+      "low": 3539.0,
+      "open": 3557.0,
+      "volume": 7957
     }
   ],
   "intraday": [
@@ -14569,13 +14577,29 @@
       "open": 3541.0,
       "timestamp": "2026-12-29T16:00:00Z",
       "volume": 118643
+    },
+    {
+      "close": 3542.0,
+      "high": 3571.0,
+      "low": 3541.0,
+      "open": 3557.0,
+      "timestamp": "2026-12-30T08:00:00Z",
+      "volume": 5230
+    },
+    {
+      "close": 3547.0,
+      "high": 3547.0,
+      "low": 3539.0,
+      "open": 3542.0,
+      "timestamp": "2026-12-30T09:00:00Z",
+      "volume": 574
     }
   ],
   "quote": {
-    "as_of_date": "2026-12-29",
-    "previous_close": 3658.0,
-    "previous_close_date": "2026-12-24"
+    "as_of_date": "2026-12-30",
+    "previous_close": 3545.0,
+    "previous_close_date": "2026-12-29"
   },
   "ticker": "EDV.L",
-  "updated_at": "2026-12-30T01:58:11Z"
+  "updated_at": "2026-12-30T09:27:58Z"
 }
