@@ -101,7 +101,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-01T02:49:13Z",
+  "generated_at": "2027-01-01T11:19:09Z",
   "instruments": [
     {
       "base_severity": 5,
@@ -879,9 +879,9 @@
         },
         "last_price": 3563.6001,
         "moving_averages": {
-          "100": 3986.664,
-          "200": 4177.2655,
-          "50": 3753.222
+          "100": 3986.742,
+          "200": 4177.3045,
+          "50": 3753.378
         },
         "new_swing_low": false,
         "previous_close": 3533.6,
