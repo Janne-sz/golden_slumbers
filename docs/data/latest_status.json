@@ -101,7 +101,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-31T21:55:05Z",
+  "generated_at": "2027-01-01T02:49:13Z",
   "instruments": [
     {
       "base_severity": 5,
@@ -114,7 +114,7 @@
         "below_ma200": true,
         "below_ma50": true,
         "daily_change_pct": 1.072,
-        "data_is_stale": false,
+        "data_is_stale": true,
         "down_streak_days": 3,
         "history_days": 831,
         "hourly_change_pct": -0.215,
@@ -167,7 +167,7 @@
         "below_ma200": true,
         "below_ma50": true,
         "daily_change_pct": 1.107,
-        "data_is_stale": false,
+        "data_is_stale": true,
         "down_streak_days": 3,
         "history_days": 840,
         "hourly_change_pct": -0.376,
@@ -220,7 +220,7 @@
         "below_ma200": true,
         "below_ma50": true,
         "daily_change_pct": 0.687,
-        "data_is_stale": false,
+        "data_is_stale": true,
         "down_streak_days": 3,
         "history_days": 840,
         "hourly_change_pct": -0.333,
@@ -273,7 +273,7 @@
         "below_ma200": false,
         "below_ma50": false,
         "daily_change_pct": 1.167,
-        "data_is_stale": false,
+        "data_is_stale": true,
         "down_streak_days": 3,
         "history_days": 840,
         "hourly_change_pct": -0.478,
@@ -326,7 +326,7 @@
         "below_ma200": false,
         "below_ma50": false,
         "daily_change_pct": 0.49,
-        "data_is_stale": false,
+        "data_is_stale": true,
         "down_streak_days": 3,
         "history_days": 840,
         "hourly_change_pct": -0.499,
@@ -378,7 +378,7 @@
         "below_ma200": true,
         "below_ma50": true,
         "daily_change_pct": 0.589,
-        "data_is_stale": false,
+        "data_is_stale": true,
         "down_streak_days": 3,
         "history_days": 840,
         "hourly_change_pct": -0.444,
@@ -431,7 +431,7 @@
         "below_ma200": true,
         "below_ma50": true,
         "daily_change_pct": 1.19,
-        "data_is_stale": false,
+        "data_is_stale": true,
         "down_streak_days": 3,
         "history_days": 840,
         "hourly_change_pct": -0.316,
@@ -484,7 +484,7 @@
         "below_ma200": true,
         "below_ma50": true,
         "daily_change_pct": 1.05,
-        "data_is_stale": false,
+        "data_is_stale": true,
         "down_streak_days": 4,
         "history_days": 840,
         "hourly_change_pct": -0.255,
@@ -643,7 +643,7 @@
         "below_ma200": true,
         "below_ma50": true,
         "daily_change_pct": 0.394,
-        "data_is_stale": false,
+        "data_is_stale": true,
         "down_streak_days": 3,
         "history_days": 840,
         "hourly_change_pct": -0.14,
@@ -696,7 +696,7 @@
         "below_ma200": true,
         "below_ma50": true,
         "daily_change_pct": 2.572,
-        "data_is_stale": false,
+        "data_is_stale": true,
         "down_streak_days": 3,
         "history_days": 840,
         "hourly_change_pct": -0.35,
@@ -749,7 +749,7 @@
         "below_ma200": true,
         "below_ma50": true,
         "daily_change_pct": 1.309,
-        "data_is_stale": false,
+        "data_is_stale": true,
         "down_streak_days": 3,
         "history_days": 840,
         "hourly_change_pct": -0.425,
@@ -879,9 +879,9 @@
         },
         "last_price": 3563.6001,
         "moving_averages": {
-          "100": 3986.623,
-          "200": 4177.245,
-          "50": 3753.14
+          "100": 3986.664,
+          "200": 4177.2655,
+          "50": 3753.222
         },
         "new_swing_low": false,
         "previous_close": 3533.6,
@@ -1064,9 +1064,7 @@
       "ticker": "0P0001KRE8"
     }
   ],
-  "notifications_sent": [
-    "FNV"
-  ],
+  "notifications_sent": [],
   "schema_version": 1,
   "status": "ok"
 }
